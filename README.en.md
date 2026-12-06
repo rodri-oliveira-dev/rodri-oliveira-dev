@@ -2,7 +2,7 @@
 <!-- cspell:words Español Latinoamérica -->
 
 <p align="left">
-  <a href="https://rodri-oliveira-dev.github.io/" aria-label="Professional portfolio">
+  <a href="https://rodrioliveira.com/" aria-label="Professional portfolio">
     <img src="assets/brand/ro-architect-mark.png" alt="Rodrigo de Oliveira's professional portfolio" width="64" />
   </a>
 </p>
@@ -36,9 +36,9 @@ This profile brings together the libraries, tools, and hands-on labs I maintain 
 
 **Professional links**
 
-- 🧭 [Professional portfolio](https://rodri-oliveira-dev.github.io/)
-- 📄 [Resume](https://rodri-oliveira-dev.github.io/en/resume/)
-- 🤝 [Consulting services](https://rodri-oliveira-dev.github.io/en/services/)
+- 🧭 [Professional portfolio](https://rodrioliveira.com/)
+- 📄 [Resume](https://rodrioliveira.com/en/resume/)
+- 🤝 [Consulting services](https://rodrioliveira.com/en/services/)
 - 💼 [LinkedIn](https://www.linkedin.com/in/rodri-oliveira-dev)
 - ✍️ [DEV.to](https://dev.to/rodri-oliveira-dev)
 - 📦 [NuGet](https://www.nuget.org/profiles/rodri-oliveira-dev)
@@ -53,13 +53,13 @@ Tools, libraries, and labs that connect architectural decisions to implementatio
 
 *Architecture governance tool*
 
-Helps teams keep architecture decision records (ADRs) consistent and traceable. Its .NET CLI creates, validates, and indexes ADRs. Optional impact and drift analyses rely on clearly scoped evidence and support, rather than replace, architectural judgment. An independent [read-only MCP server](https://github.com/rodri-oliveira-dev/adr-guard/blob/main/docs/mcp.md) offers tools to compatible agents, while [Agent Skills](https://github.com/rodri-oliveira-dev/adr-guard/blob/main/docs/skills/README.md) guide their use without delegating architectural decisions. The [case study](https://rodri-oliveira-dev.github.io/en/case-studies/adr-guard/) explores the decisions and trade-offs behind the tool.
+Helps teams keep architecture decision records (ADRs) consistent and traceable. Its .NET CLI creates, validates, and indexes ADRs. Optional impact and drift analyses rely on clearly scoped evidence and support, rather than replace, architectural judgment. An independent [read-only MCP server](https://github.com/rodri-oliveira-dev/adr-guard/blob/main/docs/mcp.md) offers tools to compatible agents, while [Agent Skills](https://github.com/rodri-oliveira-dev/adr-guard/blob/main/docs/skills/README.md) guide their use without delegating architectural decisions. The [case study](https://rodrioliveira.com/en/case-studies/adr-guard/) explores the decisions and trade-offs behind the tool.
 
 ### [Dapper.FluentMap](https://github.com/rodri-oliveira-dev/Dapper-FluentMap)
 
 *.NET library*
 
-Maps .NET objects to database columns when Dapper's default conventions fall short, without adding attributes to domain models. Its ongoing development balances a fluent API and extensibility with compatibility for existing applications. The [case study](https://rodri-oliveira-dev.github.io/en/case-studies/dapper-fluentmap/) explores the benefits and limits of this abstraction.
+Maps .NET objects to database columns when Dapper's default conventions fall short, without adding attributes to domain models. Its ongoing development balances a fluent API and extensibility with compatibility for existing applications. The [case study](https://rodrioliveira.com/en/case-studies/dapper-fluentmap/) explores the benefits and limits of this abstraction.
 
 ### [Repo2C4](https://github.com/rodri-oliveira-dev/Repo2C4)
 
@@ -77,7 +77,7 @@ Provides a reproducible .NET microservices environment for exploring eventual co
 
 *.NET integration library*
 
-Addresses failures, concurrent processing, and duplicate requests in outbound webhook delivery. Stable IDs make enqueue operations idempotent. Leases and retries support at-least-once delivery through an application-provided durable store, so receivers still need to handle duplicates. The [case study](https://rodri-oliveira-dev.github.io/en/case-studies/reliable-webhooks/) explains these guarantees and their limits.
+Addresses failures, concurrent processing, and duplicate requests in outbound webhook delivery. Stable IDs make enqueue operations idempotent. Leases and retries support at-least-once delivery through an application-provided durable store, so receivers still need to handle duplicates. The [case study](https://rodrioliveira.com/en/case-studies/reliable-webhooks/) explains these guarantees and their limits.
 
 ### [ComplexityAnalysis.Analyzers](https://github.com/rodri-oliveira-dev/complexity-analyzers)
 
