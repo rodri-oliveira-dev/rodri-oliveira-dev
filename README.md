@@ -2,7 +2,7 @@
 <!-- cspell:words Español Latinoamérica -->
 
 <p align="left">
-  <a href="https://rodri-oliveira-dev.github.io/" aria-label="Portfólio profissional">
+  <a href="https://rodrioliveira.com/" aria-label="Portfólio profissional">
     <img src="assets/brand/ro-architect-mark.png" alt="Portfólio profissional de Rodrigo de Oliveira" width="64" />
   </a>
 </p>
@@ -36,9 +36,9 @@ Aqui compartilho bibliotecas, ferramentas e laboratórios que mantenho para expe
 
 **Links profissionais**
 
-- 🧭 [Portfólio profissional](https://rodri-oliveira-dev.github.io/)
-- 📄 [Currículo](https://rodri-oliveira-dev.github.io/curriculo/)
-- 🤝 [Serviços de consultoria](https://rodri-oliveira-dev.github.io/servicos/)
+- 🧭 [Portfólio profissional](https://rodrioliveira.com/)
+- 📄 [Currículo](https://rodrioliveira.com/curriculo/)
+- 🤝 [Serviços de consultoria](https://rodrioliveira.com/servicos/)
 - 💼 [LinkedIn](https://www.linkedin.com/in/rodri-oliveira-dev)
 - ☕ [Café com código](https://www.linkedin.com/newsletters/caf%C3%A9-com-c%C3%B3digo-6880618748047314945)
 - 📦 [NuGet](https://www.nuget.org/profiles/rodri-oliveira-dev)
@@ -53,13 +53,13 @@ Ferramentas, bibliotecas e laboratórios que conectam decisões de arquitetura �
 
 *Ferramenta de governança arquitetural*
 
-Ajuda equipes a manter registros de decisão consistentes e rastreáveis. A CLI em .NET cria, valida e indexa ADRs. As análises opcionais de impacto e desvios arquiteturais se baseiam em evidências verificáveis, sem substituir a avaliação humana. Um [servidor MCP independente](https://github.com/rodri-oliveira-dev/adr-guard/blob/main/docs/mcp.md) oferece ferramentas de leitura para agentes compatíveis, e as [Agent Skills](https://github.com/rodri-oliveira-dev/adr-guard/blob/main/docs/skills/README.md) orientam seu uso sem delegar decisões arquiteturais. O [estudo de caso](https://rodri-oliveira-dev.github.io/case-studies/adr-guard/) detalha decisões e trade-offs.
+Ajuda equipes a manter registros de decisão consistentes e rastreáveis. A CLI em .NET cria, valida e indexa ADRs. As análises opcionais de impacto e desvios arquiteturais se baseiam em evidências verificáveis, sem substituir a avaliação humana. Um [servidor MCP independente](https://github.com/rodri-oliveira-dev/adr-guard/blob/main/docs/mcp.md) oferece ferramentas de leitura para agentes compatíveis, e as [Agent Skills](https://github.com/rodri-oliveira-dev/adr-guard/blob/main/docs/skills/README.md) orientam seu uso sem delegar decisões arquiteturais. O [estudo de caso](https://rodrioliveira.com/case-studies/adr-guard/) detalha decisões e trade-offs.
 
 ### [Dapper.FluentMap](https://github.com/rodri-oliveira-dev/Dapper-FluentMap)
 
 *Biblioteca .NET*
 
-Resolve mapeamentos entre objetos .NET e colunas do banco de dados quando as convenções do Dapper não bastam, sem adicionar atributos aos modelos. Sua evolução busca conciliar uma API fluente e extensível com a compatibilidade de aplicações existentes, preservando contratos públicos durante a modernização incremental. O [estudo de caso](https://rodri-oliveira-dev.github.io/case-studies/dapper-fluentmap/) discute os limites dessa abstração.
+Resolve mapeamentos entre objetos .NET e colunas do banco de dados quando as convenções do Dapper não bastam, sem adicionar atributos aos modelos. Sua evolução busca conciliar uma API fluente e extensível com a compatibilidade de aplicações existentes, preservando contratos públicos durante a modernização incremental. O [estudo de caso](https://rodrioliveira.com/case-studies/dapper-fluentmap/) discute os limites dessa abstração.
 
 ### [Repo2C4](https://github.com/rodri-oliveira-dev/Repo2C4)
 
@@ -77,7 +77,7 @@ Explora decisões sobre consistência eventual, falhas e rastreabilidade por mei
 
 *Biblioteca .NET para integração*
 
-Trata falhas, concorrência e duplicidade na entrega de webhooks de saída. IDs estáveis tornam o enfileiramento idempotente. Leases (posse temporária do trabalho) e novas tentativas dão suporte à entrega at-least-once, desde que a aplicação forneça armazenamento durável e o destinatário tolere duplicatas. O [estudo de caso](https://rodri-oliveira-dev.github.io/case-studies/reliable-webhooks/) examina essas garantias e seus limites.
+Trata falhas, concorrência e duplicidade na entrega de webhooks de saída. IDs estáveis tornam o enfileiramento idempotente. Leases (posse temporária do trabalho) e novas tentativas dão suporte à entrega at-least-once, desde que a aplicação forneça armazenamento durável e o destinatário tolere duplicatas. O [estudo de caso](https://rodrioliveira.com/case-studies/reliable-webhooks/) examina essas garantias e seus limites.
 
 ### [ComplexityAnalysis.Analyzers](https://github.com/rodri-oliveira-dev/complexity-analyzers)
 
