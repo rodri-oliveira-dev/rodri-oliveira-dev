@@ -1,7 +1,7 @@
 [Português](README.md) | [English](README.en.md) | **Español (Latinoamérica)**
 
 <p align="left">
-  <a href="https://rodri-oliveira-dev.github.io/" aria-label="Portafolio profesional">
+  <a href="https://rodrioliveira.com/" aria-label="Portafolio profesional">
     <img src="assets/brand/ro-architect-mark.png" alt="Portafolio profesional de Rodrigo de Oliveira" width="64" />
   </a>
 </p>
@@ -35,9 +35,9 @@ En este perfil comparto bibliotecas, herramientas y laboratorios que mantengo pa
 
 **Enlaces profesionales**
 
-- 🧭 [Portafolio profesional](https://rodri-oliveira-dev.github.io/)
-- 📄 [Currículum](https://rodri-oliveira-dev.github.io/es/curriculo/)
-- 🤝 [Servicios de consultoría](https://rodri-oliveira-dev.github.io/es/servicios/)
+- 🧭 [Portafolio profesional](https://rodrioliveira.com/)
+- 📄 [Currículum](https://rodrioliveira.com/es/curriculo/)
+- 🤝 [Servicios de consultoría](https://rodrioliveira.com/es/servicios/)
 - 💼 [LinkedIn](https://www.linkedin.com/in/rodri-oliveira-dev)
 - ☕ [Café com código](https://www.linkedin.com/newsletters/caf%C3%A9-com-c%C3%B3digo-6880618748047314945)
 - 📦 [NuGet](https://www.nuget.org/profiles/rodri-oliveira-dev)
@@ -52,13 +52,13 @@ Herramientas, bibliotecas y laboratorios que conectan las decisiones de arquitec
 
 *Herramienta de gobernanza de arquitectura*
 
-Ayuda a los equipos a mantener registros de decisiones arquitectónicas (ADR) consistentes y rastreables. Su CLI en .NET permite crear, validar e indexar estos registros. Los análisis opcionales de impacto y desviaciones arquitectónicas se basan en evidencia verificable, sin reemplazar el criterio profesional. Un [servidor MCP independiente y de solo lectura](https://github.com/rodri-oliveira-dev/adr-guard/blob/main/docs/mcp.md) ofrece herramientas a agentes compatibles, mientras que las [Agent Skills](https://github.com/rodri-oliveira-dev/adr-guard/blob/main/docs/skills/README.md) orientan su uso sin delegar decisiones arquitectónicas. El [estudio de caso](https://rodri-oliveira-dev.github.io/es/case-studies/adr-guard/) explica las decisiones tomadas y sus implicaciones.
+Ayuda a los equipos a mantener registros de decisiones arquitectónicas (ADR) consistentes y rastreables. Su CLI en .NET permite crear, validar e indexar estos registros. Los análisis opcionales de impacto y desviaciones arquitectónicas se basan en evidencia verificable, sin reemplazar el criterio profesional. Un [servidor MCP independiente y de solo lectura](https://github.com/rodri-oliveira-dev/adr-guard/blob/main/docs/mcp.md) ofrece herramientas a agentes compatibles, mientras que las [Agent Skills](https://github.com/rodri-oliveira-dev/adr-guard/blob/main/docs/skills/README.md) orientan su uso sin delegar decisiones arquitectónicas. El [estudio de caso](https://rodrioliveira.com/es/case-studies/adr-guard/) explica las decisiones tomadas y sus implicaciones.
 
 ### [Dapper.FluentMap](https://github.com/rodri-oliveira-dev/Dapper-FluentMap)
 
 *Biblioteca .NET*
 
-Resuelve el mapeo entre objetos .NET y columnas de bases de datos cuando las convenciones de Dapper no son suficientes, sin agregar atributos a los modelos. Su evolución busca combinar una API fluida y extensible con la compatibilidad de las aplicaciones existentes, preservando los contratos públicos durante una modernización gradual. El [estudio de caso](https://rodri-oliveira-dev.github.io/es/case-studies/dapper-fluentmap/) analiza los límites de esta abstracción.
+Resuelve el mapeo entre objetos .NET y columnas de bases de datos cuando las convenciones de Dapper no son suficientes, sin agregar atributos a los modelos. Su evolución busca combinar una API fluida y extensible con la compatibilidad de las aplicaciones existentes, preservando los contratos públicos durante una modernización gradual. El [estudio de caso](https://rodrioliveira.com/es/case-studies/dapper-fluentmap/) analiza los límites de esta abstracción.
 
 ### [Repo2C4](https://github.com/rodri-oliveira-dev/Repo2C4)
 
@@ -76,7 +76,7 @@ Permite explorar decisiones sobre consistencia eventual, manejo de fallas y traz
 
 *Biblioteca .NET para integraciones*
 
-Aborda las fallas, la concurrencia y las entregas duplicadas de webhooks salientes. Los identificadores estables permiten agregar eventos a la cola de forma idempotente. La asignación temporal del trabajo (leases) y los reintentos respaldan una entrega de al menos una vez (at-least-once), siempre que la aplicación proporcione almacenamiento duradero y que el sistema receptor tolere duplicados. El [estudio de caso](https://rodri-oliveira-dev.github.io/es/case-studies/reliable-webhooks/) examina estas garantías y sus límites.
+Aborda las fallas, la concurrencia y las entregas duplicadas de webhooks salientes. Los identificadores estables permiten agregar eventos a la cola de forma idempotente. La asignación temporal del trabajo (leases) y los reintentos respaldan una entrega de al menos una vez (at-least-once), siempre que la aplicación proporcione almacenamiento duradero y que el sistema receptor tolere duplicados. El [estudio de caso](https://rodrioliveira.com/es/case-studies/reliable-webhooks/) examina estas garantías y sus límites.
 
 ### [ComplexityAnalysis.Analyzers](https://github.com/rodri-oliveira-dev/complexity-analyzers)
 
