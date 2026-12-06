@@ -51,13 +51,13 @@ class ProfileReadmeTests(unittest.TestCase):
     def test_spanish_readme_links_to_spanish_case_studies(self):
         for slug in ("adr-guard", "dapper-fluentmap", "reliable-webhooks"):
             self.assertIn(
-                f"https://rodri-oliveira-dev.github.io/es/case-studies/{slug}/",
+                f"https://rodrioliveira.com/es/case-studies/{slug}/",
                 self.documents["es"],
             )
 
     def test_professional_links_and_governance_remain_available(self):
         common = (
-            "https://rodri-oliveira-dev.github.io/",
+            "https://rodrioliveira.com/",
             "https://www.linkedin.com/in/rodri-oliveira-dev",
             "https://www.nuget.org/profiles/rodri-oliveira-dev",
             "https://github.com/rodri-oliveira-dev/.github",
