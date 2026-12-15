@@ -2,15 +2,38 @@
   "schema_version": 2,
   "profile": "rodri-oliveira-dev",
   "scope": "All public PRs authored by this profile in repositories owned by others",
-  "last_successful_sync": "2026-11-28T09:12:25Z",
+  "last_successful_sync": "2026-12-15T09:16:55Z",
   "totals": {
-    "repositories": 23,
-    "pull_requests": 39,
+    "repositories": 24,
+    "pull_requests": 40,
     "merged": 32,
-    "open": 6,
+    "open": 7,
     "closed_unmerged": 1
   },
   "projects": [
+    {
+      "repository": "jupiutrera/open-chess",
+      "url": "https://github.com/jupiutrera/open-chess",
+      "activity_at": "2026-12-14T12:52:04Z",
+      "pull_requests": [
+        {
+          "id": 7000944795,
+          "number": 107,
+          "url": "https://github.com/jupiutrera/open-chess/pull/107",
+          "title": "feat(i18n): add Brazilian Portuguese localization",
+          "status": "open",
+          "created_at": "2026-12-14T12:52:04Z",
+          "updated_at": "2026-12-14T12:52:04Z",
+          "merged_at": null
+        }
+      ],
+      "totals": {
+        "pull_requests": 1,
+        "merged": 0,
+        "open": 1,
+        "closed_unmerged": 0
+      }
+    },
     {
       "repository": "onyks-os/USBGuardGUI",
       "url": "https://github.com/onyks-os/USBGuardGUI",
