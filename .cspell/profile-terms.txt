@@ -10,11 +10,13 @@ CrispyWaffle
 Dapper
 dotnet
 DotNetRepoInspector
+Engenharia
 extensibilidad
 FluentMap
 HANA
 Henk
 HMAC
+idempotencia
 idempotente
 Inbox
 Kafka
@@ -37,6 +39,7 @@ Redis
 Repo2C4
 Rodrigo
 Roslyn
+sénior
 serialização
 SHA
 stdio
@@ -44,5 +47,6 @@ Terraform
 Tomlyn
 YamlDotNet
 infographics
+infografía
 infografías
 renderización

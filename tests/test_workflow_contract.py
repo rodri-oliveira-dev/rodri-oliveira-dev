@@ -28,6 +28,7 @@ class WorkflowContractTests(unittest.TestCase):
         self.assertIn("cmp preview/docs/open-source-contributions.es.md", self.source)
         self.assertIn("- docs/open-source-contributions.es.md", self.source)
         self.assertIn("- README.es.md", self.source)
+        self.assertIn("- README.pt.md", self.source)
 
     def test_concurrency_and_main_gate_are_present(self):
         self.assertIn("concurrency:", self.source)

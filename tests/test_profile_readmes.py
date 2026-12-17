@@ -6,9 +6,8 @@ from pathlib import Path
 PROJECTS = (
     "adr-guard",
     "Dapper-FluentMap",
-    "Repo2C4",
-    "poc-arquitetura",
     "ReliableWebhooks",
+    "dotnet-observability-lab",
     "complexity-analyzers",
 )
 BOARD_URL = "https://github.com/users/rodri-oliveira-dev/projects/1/views/1"
@@ -18,8 +17,8 @@ class ProfileReadmeTests(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
         cls.documents = {
-            "pt": Path("README.md").read_text(encoding="utf-8"),
-            "en": Path("README.en.md").read_text(encoding="utf-8"),
+            "pt": Path("README.pt.md").read_text(encoding="utf-8"),
+            "en": Path("README.md").read_text(encoding="utf-8"),
             "es": Path("README.es.md").read_text(encoding="utf-8"),
         }
 
@@ -30,7 +29,7 @@ class ProfileReadmeTests(unittest.TestCase):
                 self.assertEqual(content.count("### ["), len(PROJECTS))
                 self.assertNotIn("github-stats-extended.vercel.app", content)
                 self.assertNotIn(BOARD_URL, content)
-                self.assertIn('src="assets/brand/ro-architect-mark.png"', content)
+                self.assertIn('src="assets/brand/ro-architect-mark.light.svg"', content)
 
     def test_project_highlights_are_present_and_consistently_ordered(self):
         for language, content in self.documents.items():
@@ -40,16 +39,22 @@ class ProfileReadmeTests(unittest.TestCase):
                     for project in PROJECTS
                 ]
                 self.assertEqual(positions, sorted(positions))
+                self.assertLess(content.index("## Engenharia .NET"), positions[0])
+                self.assertNotIn("repo2c4", content.lower())
+                self.assertIn("Henk Mollema", content)
 
     def test_each_language_links_to_an_available_contributions_catalog(self):
         self.assertIn("(docs/open-source-contributions.md)", self.documents["pt"])
         self.assertIn("(docs/open-source-contributions.en.md)", self.documents["en"])
         self.assertIn("(docs/open-source-contributions.es.md)", self.documents["es"])
-        self.assertIn("[English](README.en.md)", self.documents["pt"])
-        self.assertIn("[Português](README.md)", self.documents["en"])
+        self.assertIn("[English](README.md)", self.documents["pt"])
+        self.assertIn("[English](README.md)", self.documents["es"])
+        self.assertIn("[Português](README.pt.md)", self.documents["en"])
+        self.assertIn("[Português](README.pt.md)", self.documents["es"])
+        self.assertTrue(self.documents["en"].startswith("**English**"))
 
     def test_spanish_readme_links_to_spanish_case_studies(self):
-        for slug in ("adr-guard", "dapper-fluentmap", "reliable-webhooks"):
+        for slug in ("engenharia-dotnet", "adr-guard", "dapper-fluentmap", "reliable-webhooks", "dotnet-observability-lab"):
             self.assertIn(
                 f"https://rodrioliveira.com/es/case-studies/{slug}/",
                 self.documents["es"],
@@ -57,13 +62,14 @@ class ProfileReadmeTests(unittest.TestCase):
 
     def test_professional_links_and_governance_remain_available(self):
         common = (
-            "https://rodrioliveira.com/",
             "https://www.linkedin.com/in/rodri-oliveira-dev",
             "https://www.nuget.org/profiles/rodri-oliveira-dev",
             "https://github.com/rodri-oliveira-dev/.github",
         )
         for language, content in self.documents.items():
             with self.subTest(language=language):
+                locale = "" if language == "pt" else f"{language}/"
+                self.assertIn(f"https://rodrioliveira.com/{locale})", content)
                 for url in common:
                     self.assertIn(url, content)
         self.assertIn("Café com código", self.documents["pt"])
