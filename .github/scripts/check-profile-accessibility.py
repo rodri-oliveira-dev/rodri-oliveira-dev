@@ -6,23 +6,50 @@ import sys
 
 ROOT = Path(__file__).resolve().parents[2]
 READMES = {
-    "README.md": ("português", "pt"),
-    "README.en.md": ("english", "en"),
+    "README.md": ("english", "en"),
+    "README.pt.md": ("português", "pt"),
     "README.es.md": ("español", "es"),
 }
+DARK = "(prefers-color-scheme: dark)"
+LIGHT = "(prefers-color-scheme: light)"
+MOBILE = "(max-width: 767px)"
 
 
 class Images(HTMLParser):
     def __init__(self):
         super().__init__()
         self.images = []
-        self.sources = []
+        self.pictures = []
+        self.picture = None
 
     def handle_starttag(self, tag, attrs):
+        if tag == "picture":
+            self.picture = []
+            self.pictures.append(self.picture)
+        if self.picture is not None and tag in {"source", "img"}:
+            self.picture.append((tag, dict(attrs)))
         if tag == "img":
             self.images.append(dict(attrs))
-        elif tag == "source":
-            self.sources.append(dict(attrs))
+
+    def handle_endtag(self, tag):
+        if tag == "picture":
+            self.picture = None
+
+
+def check_picture(picture, sources, fallback):
+    errors = []
+    actual_sources = [
+        (attrs.get("media"), attrs.get("srcset"))
+        for tag, attrs in picture if tag == "source"
+    ]
+    if actual_sources != sources or not picture or picture[-1][0] != "img":
+        errors.append(f"Incorrect source order or missing final fallback for {fallback}")
+    if [attrs.get("src") for tag, attrs in picture if tag == "img"] != [fallback]:
+        errors.append(f"Expected one fallback image: {fallback}")
+    for asset in sorted({fallback, *(asset for _, asset in sources)}):
+        if not (ROOT / asset).is_file():
+            errors.append(f"Missing image asset: {asset}")
+    return errors
 
 
 def check(path, anchor, language):
@@ -43,11 +70,24 @@ def check(path, anchor, language):
         errors.append("Skipped heading level")
     if f"(ACCESSIBILITY.md#{anchor})" not in content:
         errors.append("Missing language-specific accessibility statement link")
-    for suffix in (".png", ".mobile.png"):
-        asset = f"assets/profile/software-architecture-in-practice.{language}{suffix}"
-        if not (ROOT / asset).is_file() or asset not in content:
-            errors.append(f"Missing infographic variant: {asset}")
-    if not re.search(r"</picture>\s*</p>\s*\n\s*\*\*[^*\n]+:\*\*[ \t]+\S", content):
+    brand = "assets/brand/ro-architect-mark"
+    chart = f"assets/profile/software-architecture-in-practice.{language}"
+    if len(parser.pictures) != 2:
+        errors.append("Expected a logo picture followed by an infographic picture")
+    else:
+        logo, infographic = parser.pictures
+        errors.extend(check_picture(logo, [
+            (DARK, f"{brand}.dark.svg"),
+            (LIGHT, f"{brand}.light.svg"),
+        ], f"{brand}.light.svg"))
+        errors.extend(check_picture(infographic, [
+            (f"{MOBILE} and {DARK}", f"{chart}.mobile.dark.png"),
+            (MOBILE, f"{chart}.mobile.light.png"),
+            (DARK, f"{chart}.desktop.dark.png"),
+            (LIGHT, f"{chart}.desktop.light.png"),
+        ], f"{chart}.desktop.light.png"))
+    after_infographic = content.rsplit("</picture>", 1)[-1]
+    if not re.match(r"\s*</p>\s*\n\s*\w", after_infographic):
         errors.append("Missing visible infographic description")
     return errors
 

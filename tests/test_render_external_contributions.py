@@ -210,7 +210,7 @@ class RendererTests(unittest.TestCase):
 
     def test_board_link_only_lives_in_localized_catalogs(self):
         board_url = "https://github.com/users/rodri-oliveira-dev/projects/1/views/1"
-        for readme in ("README.md", "README.en.md", "README.es.md"):
+        for readme in ("README.md", "README.pt.md", "README.es.md"):
             self.assertNotIn(board_url, Path(readme).read_text(encoding="utf-8"))
         for catalog in ("docs/open-source-contributions.md", "docs/open-source-contributions.en.md", "docs/open-source-contributions.es.md"):
             self.assertEqual(Path(catalog).read_text(encoding="utf-8").count(board_url), 1)

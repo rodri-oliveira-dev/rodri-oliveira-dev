@@ -14,7 +14,7 @@ on:
       - docs/open-source-contributions.en.md
       - docs/open-source-contributions.es.md
       - README.md
-      - README.en.md
+      - README.pt.md
       - README.es.md
   schedule:
     - cron: "0 9 * * *"
