@@ -2,35 +2,35 @@
   "schema_version": 2,
   "profile": "rodri-oliveira-dev",
   "scope": "All public PRs authored by this profile in repositories owned by others",
-  "last_successful_sync": "2026-12-15T09:16:55Z",
+  "last_successful_sync": "2026-12-19T09:10:17Z",
   "totals": {
     "repositories": 24,
     "pull_requests": 40,
-    "merged": 32,
-    "open": 7,
+    "merged": 33,
+    "open": 6,
     "closed_unmerged": 1
   },
   "projects": [
     {
       "repository": "jupiutrera/open-chess",
       "url": "https://github.com/jupiutrera/open-chess",
-      "activity_at": "2026-12-14T12:52:04Z",
+      "activity_at": "2026-12-18T10:54:48Z",
       "pull_requests": [
         {
           "id": 7000944795,
           "number": 107,
           "url": "https://github.com/jupiutrera/open-chess/pull/107",
-          "title": "feat(i18n): add Brazilian Portuguese localization",
-          "status": "open",
+          "title": "feat: The app is available in Brazilian Portuguese",
+          "status": "merged",
           "created_at": "2026-12-14T12:52:04Z",
-          "updated_at": "2026-12-14T12:52:04Z",
-          "merged_at": null
+          "updated_at": "2026-12-18T10:54:48Z",
+          "merged_at": "2026-12-18T10:54:48Z"
         }
       ],
       "totals": {
         "pull_requests": 1,
-        "merged": 0,
-        "open": 1,
+        "merged": 1,
+        "open": 0,
         "closed_unmerged": 0
       }
     },
