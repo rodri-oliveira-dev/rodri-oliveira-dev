@@ -12,11 +12,11 @@ Este catálogo reúne los pull requests públicos que abrí en proyectos de terc
 
 | PRs encontrados | PRs integrados | PRs abiertos | Repositorios externos |
 | :---: | :---: | :---: | :---: |
-| **40** | **32** | **7** | **24** |
+| **40** | **33** | **6** | **24** |
 
-**80%** de los PRs integrados · `▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▱▱▱▱` · **1** PR cerrado sin integrar
+**82%** de los PRs integrados · `▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▱▱▱` · **1** PR cerrado sin integrar
 
-**Última sincronización correcta:** 15/12/2026
+**Última sincronización correcta:** 19/12/2026
 
 _La fecha corresponde a la sincronización que produjo la versión publicada actual; las consultas sin cambios en los datos no generan commits._
 
@@ -42,11 +42,11 @@ _La fecha corresponde a la sincronización que produjo la versión publicada act
 
 | Repositorio | Pull request | Integrado el |
 | --- | --- | --- |
+| [jupiutrera/open-chess](https://github.com/jupiutrera/open-chess) | [#107](https://github.com/jupiutrera/open-chess/pull/107) — feat: The app is available in Brazilian Portuguese | 18/12/2026 |
 | [onyks-os/USBGuardGUI](https://github.com/onyks-os/USBGuardGUI) | [#71](https://github.com/onyks-os/USBGuardGUI/pull/71) — feat(i18n): add Brazilian Portuguese (pt\_BR) translation | 27/11/2026 |
 | [ThreeMammals/Ocelot](https://github.com/ThreeMammals/Ocelot) | [#2421](https://github.com/ThreeMammals/Ocelot/pull/2421) — #714 #792 #1485 #1685 Thorough testing for MIME type \`multipart/form-data\` as HTTP \`Content‑Type\` aka RFC 7578 | 05/11/2026 |
 | [mjebrahimi/Awesome-Nuget-Packages](https://github.com/mjebrahimi/Awesome-Nuget-Packages) | [#10](https://github.com/mjebrahimi/Awesome-Nuget-Packages/pull/10) — docs: update Dapper.FluentMap repository and maintenance details | 21/10/2026 |
 | [zzzprojects/docs](https://github.com/zzzprojects/docs) | [#113](https://github.com/zzzprojects/docs/pull/113) — docs: update Dapper.FluentMap maintenance status and documentation | 21/10/2026 |
-| [mysql-net/MySqlConnector](https://github.com/mysql-net/MySqlConnector) | [#1675](https://github.com/mysql-net/MySqlConnector/pull/1675) — Remove retired Azure MySQL Single Server proxy detection | 19/10/2026 |
 
 <a id="project-index"></a>
 
@@ -74,15 +74,15 @@ _La fecha corresponde a la sincronización que produjo la versión publicada act
 <a id="repository-6a7570697574726572612f6f70656e2d6368657373"></a>
 
 <details>
-<summary><strong>jupiutrera/open-chess</strong> · 1 PR · 1 abierto</summary>
+<summary><strong>jupiutrera/open-chess</strong> · 1 PR · 1 integrado</summary>
 
 [Ver repositorio](https://github.com/jupiutrera/open-chess)
 
-**Total:** 1 · **PRs integrados:** 0 · **PRs abiertos:** 1 · **PRs cerrados sin integración:** 0
+**Total:** 1 · **PRs integrados:** 1 · **PRs abiertos:** 0 · **PRs cerrados sin integración:** 0
 
 | Pull request | Estado | Abierto el | Integrado el |
 | --- | --- | --- | --- |
-| [#107](https://github.com/jupiutrera/open-chess/pull/107) — feat(i18n): add Brazilian Portuguese localization | Abierto | 14/12/2026 | — |
+| [#107](https://github.com/jupiutrera/open-chess/pull/107) — feat: The app is available in Brazilian Portuguese | Integrado | 14/12/2026 | 18/12/2026 |
 
 </details>
 
