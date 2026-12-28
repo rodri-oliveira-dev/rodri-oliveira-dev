@@ -96,7 +96,7 @@ No meu [repositório .github](https://github.com/rodri-oliveira-dev/.github), re
 
 ## Artigos e publicações
 
-Escrevo sobre arquitetura de software, design orientado ao domínio e .NET. Meus textos estão no [índice de publicações do portfólio](https://rodrioliveira.com/publicacoes/), na [newsletter Café com código](https://www.linkedin.com/newsletters/caf%C3%A9-com-c%C3%B3digo-6880618748047314945) e na [DEV Community](https://dev.to/rodri-oliveira-dev).
+Escrevo sobre arquitetura de software, design orientado ao domínio e .NET. Meus textos estão no [índice de artigos do portfólio](https://rodrioliveira.com/artigos/), na [newsletter Café com código](https://www.linkedin.com/newsletters/caf%C3%A9-com-c%C3%B3digo-6880618748047314945) e na [DEV Community](https://dev.to/rodri-oliveira-dev).
 
 ## Acessibilidade
 

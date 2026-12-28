@@ -96,7 +96,7 @@ I keep reusable policies and automation in my [.github repository](https://githu
 
 ## Articles and publications
 
-I write about software architecture, domain-driven design, and .NET. You can find my work in the [portfolio publication index](https://rodrioliveira.com/en/publications/), in the [Café com código newsletter](https://www.linkedin.com/newsletters/caf%C3%A9-com-c%C3%B3digo-6880618748047314945), and on [DEV Community](https://dev.to/rodri-oliveira-dev).
+I write about software architecture, domain-driven design, and .NET. You can find my work in the [portfolio article index](https://rodrioliveira.com/en/articles/), in the [Café com código newsletter](https://www.linkedin.com/newsletters/caf%C3%A9-com-c%C3%B3digo-6880618748047314945), and on [DEV Community](https://dev.to/rodri-oliveira-dev).
 
 ## Accessibility
 
