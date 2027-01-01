@@ -2,7 +2,7 @@
   "name": "rodri-oliveira-dev-profile",
   "private": true,
   "devDependencies": {
-    "@cspell/dict-es-es": "3.0.9",
-    "@cspell/dict-pt-br": "2.4.4"
+    "@cspell/dict-es-es": "3.0.10",
+    "@cspell/dict-pt-br": "2.4.5"
   }
 }
