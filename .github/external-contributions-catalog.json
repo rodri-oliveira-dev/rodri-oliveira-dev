@@ -2,7 +2,7 @@
   "schema_version": 2,
   "profile": "rodri-oliveira-dev",
   "scope": "All public PRs authored by this profile in repositories owned by others",
-  "last_successful_sync": "2026-12-30T09:12:16Z",
+  "last_successful_sync": "2027-01-02T09:10:32Z",
   "totals": {
     "repositories": 26,
     "pull_requests": 42,
@@ -11,6 +11,29 @@
     "closed_unmerged": 1
   },
   "projects": [
+    {
+      "repository": "adr/adr.github.io",
+      "url": "https://github.com/adr/adr.github.io",
+      "activity_at": "2027-01-01T15:13:23Z",
+      "pull_requests": [
+        {
+          "id": 7362798275,
+          "number": 135,
+          "url": "https://github.com/adr/adr.github.io/pull/135",
+          "title": "Add ADR Guard to the decision capturing tools list",
+          "status": "open",
+          "created_at": "2026-12-29T15:50:31Z",
+          "updated_at": "2027-01-01T15:13:23Z",
+          "merged_at": null
+        }
+      ],
+      "totals": {
+        "pull_requests": 1,
+        "merged": 0,
+        "open": 1,
+        "closed_unmerged": 0
+      }
+    },
     {
       "repository": "quozd/awesome-dotnet",
       "url": "https://github.com/quozd/awesome-dotnet",
@@ -24,29 +47,6 @@
           "status": "open",
           "created_at": "2026-12-29T15:53:40Z",
           "updated_at": "2026-12-29T15:54:55Z",
-          "merged_at": null
-        }
-      ],
-      "totals": {
-        "pull_requests": 1,
-        "merged": 0,
-        "open": 1,
-        "closed_unmerged": 0
-      }
-    },
-    {
-      "repository": "adr/adr.github.io",
-      "url": "https://github.com/adr/adr.github.io",
-      "activity_at": "2026-12-29T15:50:31Z",
-      "pull_requests": [
-        {
-          "id": 7362798275,
-          "number": 135,
-          "url": "https://github.com/adr/adr.github.io/pull/135",
-          "title": "Add ADR Guard to the decision capturing tools list",
-          "status": "open",
-          "created_at": "2026-12-29T15:50:31Z",
-          "updated_at": "2026-12-29T15:50:31Z",
           "merged_at": null
         }
       ],
