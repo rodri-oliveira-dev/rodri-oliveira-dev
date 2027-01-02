@@ -16,7 +16,7 @@ Este catálogo reúne Pull Requests públicos que abri em projetos de terceiros.
 
 **78%** dos PRs integrados · `▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▱▱▱▱` · **1** PR fechado sem integração
 
-**Última sincronização bem-sucedida:** 30/12/2026
+**Última sincronização bem-sucedida:** 02/01/2027
 
 _A data acima corresponde à sincronização que produziu a versão publicada atual; consultas sem mudança factual não geram commit._
 
@@ -54,7 +54,7 @@ _A data acima corresponde à sincronização que produziu a versão publicada at
 
 | | |
 | --- | --- |
-| [quozd/awesome-dotnet](#repository-71756f7a642f617765736f6d652d646f746e6574) | [adr/adr.github.io](#repository-6164722f6164722e6769746875622e696f) |
+| [adr/adr.github.io](#repository-6164722f6164722e6769746875622e696f) | [quozd/awesome-dotnet](#repository-71756f7a642f617765736f6d652d646f746e6574) |
 | [jupiutrera/open-chess](#repository-6a7570697574726572612f6f70656e2d6368657373) | [onyks-os/USBGuardGUI](#repository-6f6e796b732d6f732f7573626775617264677569) |
 | [punkpeye/awesome-mcp-servers](#repository-70756e6b706579652f617765736f6d652d6d63702d73657276657273) | [architecture-decision-record/architecture-decision-record](#repository-6172636869746563747572652d6465636973696f6e2d7265636f72642f6172636869746563747572652d6465636973696f6e2d7265636f7264) |
 | [ThreeMammals/Ocelot](#repository-74687265656d616d6d616c732f6f63656c6f74) | [zzzprojects/docs](#repository-7a7a7a70726f6a656374732f646f6373) |
@@ -72,21 +72,6 @@ _A data acima corresponde à sincronização que produziu a versão publicada at
 
 ## Contribuições por repositório
 
-<a id="repository-71756f7a642f617765736f6d652d646f746e6574"></a>
-
-<details>
-<summary><strong>quozd/awesome-dotnet</strong> · 1 PR · 1 aberto</summary>
-
-[Ver repositório](https://github.com/quozd/awesome-dotnet)
-
-**Total:** 1 · **PRs integrados:** 0 · **PRs abertos:** 1 · **PRs fechados sem integração:** 0
-
-| Pull request | Situação | Aberto em | Integrado em |
-| --- | --- | --- | --- |
-| [#1668](https://github.com/quozd/awesome-dotnet/pull/1668) — Add ADR Guard to the Tools category | Aberto | 29/12/2026 | — |
-
-</details>
-
 <a id="repository-6164722f6164722e6769746875622e696f"></a>
 
 <details>
@@ -99,6 +84,21 @@ _A data acima corresponde à sincronização que produziu a versão publicada at
 | Pull request | Situação | Aberto em | Integrado em |
 | --- | --- | --- | --- |
 | [#135](https://github.com/adr/adr.github.io/pull/135) — Add ADR Guard to the decision capturing tools list | Aberto | 29/12/2026 | — |
+
+</details>
+
+<a id="repository-71756f7a642f617765736f6d652d646f746e6574"></a>
+
+<details>
+<summary><strong>quozd/awesome-dotnet</strong> · 1 PR · 1 aberto</summary>
+
+[Ver repositório](https://github.com/quozd/awesome-dotnet)
+
+**Total:** 1 · **PRs integrados:** 0 · **PRs abertos:** 1 · **PRs fechados sem integração:** 0
+
+| Pull request | Situação | Aberto em | Integrado em |
+| --- | --- | --- | --- |
+| [#1668](https://github.com/quozd/awesome-dotnet/pull/1668) — Add ADR Guard to the Tools category | Aberto | 29/12/2026 | — |
 
 </details>
 
